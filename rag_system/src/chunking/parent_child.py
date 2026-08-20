@@ -16,7 +16,7 @@ from __future__ import annotations
 import uuid
 from typing import List
 
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 from .base import BaseChunker, Chunk, Document
 
