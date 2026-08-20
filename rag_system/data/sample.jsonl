@@ -1,0 +1,5 @@
+{"question": "What is the capital of France?", "ground_truth_context_ids": ["chunk_paris_01", "chunk_paris_02"], "ground_truth_answer": "The capital of France is Paris."}
+{"question": "Who wrote the theory of general relativity?", "ground_truth_context_ids": ["chunk_einstein_01"], "ground_truth_answer": "Albert Einstein published the theory of general relativity in 1915."}
+{"question": "What is photosynthesis?", "ground_truth_context_ids": ["chunk_bio_01", "chunk_bio_02"], "ground_truth_answer": "Photosynthesis is the process by which green plants convert sunlight, carbon dioxide, and water into glucose and oxygen."}
+{"question": "What are the three laws of thermodynamics?", "ground_truth_context_ids": ["chunk_thermo_01"], "ground_truth_answer": "The three laws of thermodynamics describe the relationships between thermal energy, work, and entropy in physical systems."}
+{"question": "When was the Python programming language created?", "ground_truth_context_ids": ["chunk_python_01"], "ground_truth_answer": "Python was created by Guido van Rossum and first released in 1991."}
